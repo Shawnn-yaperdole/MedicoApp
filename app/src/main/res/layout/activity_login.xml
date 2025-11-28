@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="#FFFFFF"
+    android:padding="24dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- App Logo -->
+    <ImageView
+        android:layout_width="140dp"
+        android:layout_height="140dp"
+        android:src="@drawable/medico_logo"
+        android:contentDescription="Medico Logo"
+        android:layout_marginBottom="16dp" />
+
+    <!-- App Title -->
+    <TextView
+        android:text="MEDICO APP"
+        android:textColor="#E57373"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="24dp"
+        android:gravity="center"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+
+    <!-- Role Question -->
+    <TextView
+        android:text="Are you a:"
+        android:textColor="#E57373"
+        android:textSize="16sp"
+        android:layout_marginBottom="16dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+
+    <!-- Patient Button -->
+    <Button
+        android:id="@+id/btnPatient"
+        android:layout_width="200dp"
+        android:layout_height="wrap_content"
+        android:text="Patient"
+        android:textColor="#E57373"
+        android:background="@drawable/white_button"
+        android:layout_marginBottom="12dp"
+        android:elevation="4dp" />
+
+    <!-- Health Personnel Button -->
+    <Button
+        android:id="@+id/btnHealthPersonnel"
+        android:layout_width="200dp"
+        android:layout_height="wrap_content"
+        android:text="Health Personnel"
+        android:textColor="#E57373"
+        android:background="@drawable/white_button"
+        android:elevation="4dp" />
+
+</LinearLayout>
